@@ -374,29 +374,14 @@ export const CLAUDE_MODELS: ModelInfo[] = [
     description: 'Fable 5.2 · Most powerful · Mythos-class',
   },
   {
-    id: 'claude-fable-5-1',
-    label: 'Fable 5.1',
-    description: 'Fable 5.1 · Previous Fable generation',
-  },
-  {
     id: 'claude-opus-5-5',
     label: 'Opus 5.5',
     description: 'Opus 5.5 · Latest Opus upgrade',
   },
   {
-    id: 'claude-opus-5',
-    label: 'Opus 5',
-    description: 'Opus 5 · Previous Opus generation',
-  },
-  {
     id: 'claude-sonnet-5-5',
     label: 'Sonnet 5.5',
     description: 'Sonnet 5.5 · Latest Sonnet upgrade',
-  },
-  {
-    id: 'claude-sonnet-5',
-    label: 'Sonnet 5',
-    description: 'Sonnet 5 · Use the default model',
   },
   {
     id: 'claude-haiku-4-5',
